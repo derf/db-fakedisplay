@@ -1089,16 +1089,16 @@ DISTRIBUTIONS
       parent 0
       perl 5.008001
       strictures 2.000000
-  HTML-Parser-3.86
-    pathname: O/OA/OALDERS/HTML-Parser-3.86.tar.gz
+  HTML-Parser-3.87
+    pathname: O/OA/OALDERS/HTML-Parser-3.87.tar.gz
     provides:
-      HTML::Entities 3.86
-      HTML::Filter 3.86
-      HTML::HeadParser 3.86
-      HTML::LinkExtor 3.86
-      HTML::Parser 3.86
-      HTML::PullParser 3.86
-      HTML::TokeParser 3.86
+      HTML::Entities 3.87
+      HTML::Filter 3.87
+      HTML::HeadParser 3.87
+      HTML::LinkExtor 3.87
+      HTML::Parser 3.87
+      HTML::PullParser 3.87
+      HTML::TokeParser 3.87
     requirements:
       Carp 0
       Exporter 0
@@ -1273,10 +1273,10 @@ DISTRIBUTIONS
       ExtUtils::MakeMaker 0
       Scalar::Util 1.08
       Test::More 0.88
-  JSON-XS-4.04
-    pathname: M/ML/MLEHMANN/JSON-XS-4.04.tar.gz
+  JSON-XS-4.06
+    pathname: M/ML/MLEHMANN/JSON-XS-4.06.tar.gz
     provides:
-      JSON::XS 4.04
+      JSON::XS 4.06
     requirements:
       Canary::Stability 0
       ExtUtils::MakeMaker 6.52
@@ -1961,18 +1961,18 @@ DISTRIBUTIONS
     requirements:
       Carp 0
       ExtUtils::MakeMaker 0
-  Travel-Status-DE-DBRIS-0.39
-    pathname: D/DE/DERF/Travel-Status-DE-DBRIS-0.39.tar.gz
+  Travel-Status-DE-DBRIS-0.40
+    pathname: D/DE/DERF/Travel-Status-DE-DBRIS-0.40.tar.gz
     provides:
-      Travel::Status::DE::DBRIS 0.39
-      Travel::Status::DE::DBRIS::Formation 0.39
-      Travel::Status::DE::DBRIS::Formation::Carriage 0.39
-      Travel::Status::DE::DBRIS::Formation::Group 0.39
-      Travel::Status::DE::DBRIS::Formation::Sector 0.39
-      Travel::Status::DE::DBRIS::Journey 0.39
-      Travel::Status::DE::DBRIS::JourneyAtStop 0.39
-      Travel::Status::DE::DBRIS::Location 0.39
-      Travel::Status::DE::DBRIS::Operators 0.39
+      Travel::Status::DE::DBRIS 0.40
+      Travel::Status::DE::DBRIS::Formation 0.40
+      Travel::Status::DE::DBRIS::Formation::Carriage 0.40
+      Travel::Status::DE::DBRIS::Formation::Group 0.40
+      Travel::Status::DE::DBRIS::Formation::Sector 0.40
+      Travel::Status::DE::DBRIS::Journey 0.40
+      Travel::Status::DE::DBRIS::JourneyAtStop 0.40
+      Travel::Status::DE::DBRIS::Location 0.40
+      Travel::Status::DE::DBRIS::Operators 0.40
     requirements:
       Carp 0
       Class::Accessor 0.16
@@ -1992,18 +1992,18 @@ DISTRIBUTIONS
       Test::Pod 0
       UUID 0
       perl v5.20.0
-  Travel-Status-DE-HAFAS-6.25
-    pathname: D/DE/DERF/Travel-Status-DE-HAFAS-6.25.tar.gz
+  Travel-Status-DE-HAFAS-6.26
+    pathname: D/DE/DERF/Travel-Status-DE-HAFAS-6.26.tar.gz
     provides:
-      Travel::Status::DE::HAFAS 6.25
-      Travel::Status::DE::HAFAS::Journey 6.25
-      Travel::Status::DE::HAFAS::Location 6.25
-      Travel::Status::DE::HAFAS::Message 6.25
-      Travel::Status::DE::HAFAS::Polyline 6.25
-      Travel::Status::DE::HAFAS::Product 6.25
-      Travel::Status::DE::HAFAS::Services 6.25
-      Travel::Status::DE::HAFAS::Stop 6.25
-      Travel::Status::DE::HAFAS::StopFinder 6.25
+      Travel::Status::DE::HAFAS 6.26
+      Travel::Status::DE::HAFAS::Journey 6.26
+      Travel::Status::DE::HAFAS::Location 6.26
+      Travel::Status::DE::HAFAS::Message 6.26
+      Travel::Status::DE::HAFAS::Polyline 6.26
+      Travel::Status::DE::HAFAS::Product 6.26
+      Travel::Status::DE::HAFAS::Services 6.26
+      Travel::Status::DE::HAFAS::Stop 6.26
+      Travel::Status::DE::HAFAS::StopFinder 6.26
     requirements:
       Carp 0
       Class::Accessor 0.16
